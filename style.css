@@ -1,0 +1,188 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background: #0f172a;
+    color: #f8fafc;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    width: 45px;
+    height: 45px;
+    border-radius: 14px;
+    background: #6366f1;
+    display: grid;
+    place-items: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+h1 {
+    font-size: 20px;
+    margin: 0;
+}
+
+header p {
+    color: #94a3b8;
+    font-size: 12px;
+    margin: 5px 0 0;
+}
+
+.offline {
+    color: #4ade80;
+    font-size: 12px;
+}
+
+main {
+    max-width: 600px;
+    margin: 35px auto 0;
+}
+
+.welcome {
+    margin-bottom: 25px;
+}
+
+.small {
+    color: #818cf8;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.welcome h2 {
+    font-size: 28px;
+    margin: 10px 0;
+}
+
+.welcome p:last-child {
+    color: #94a3b8;
+}
+
+.stats {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.stat-card {
+    flex: 1;
+    background: #1e293b;
+    padding: 18px;
+    border-radius: 16px;
+}
+
+.stat-card span {
+    display: block;
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.stat-card strong {
+    display: block;
+    font-size: 27px;
+    margin-top: 8px;
+}
+
+.panel {
+    background: #1e293b;
+    border-radius: 18px;
+    padding: 20px;
+}
+
+.panel h2 {
+    font-size: 18px;
+}
+
+.input-area {
+    display: flex;
+    gap: 8px;
+}
+
+.input-area input {
+    min-width: 0;
+    flex: 1;
+    padding: 14px;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    outline: none;
+    background: #0f172a;
+    color: white;
+}
+
+button {
+    border: none;
+    border-radius: 10px;
+    background: #6366f1;
+    color: white;
+    padding: 0 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:active {
+    opacity: 0.7;
+}
+
+.list-title {
+    margin-top: 28px;
+}
+
+.task {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px;
+    margin-top: 9px;
+    border-radius: 11px;
+    background: #0f172a;
+}
+
+.task input {
+    width: 18px;
+    height: 18px;
+    accent-color: #6366f1;
+}
+
+.task-text {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+.task.done .task-text {
+    color: #64748b;
+    text-decoration: line-through;
+}
+
+.task button {
+    padding: 8px 10px;
+    background: #dc2626;
+}
+
+#emptyMessage {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+footer {
+    text-align: center;
+    color: #64748b;
+    font-size: 12px;
+    padding: 25px 0;
+}
