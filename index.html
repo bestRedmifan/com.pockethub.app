@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0f172a">
+    <title>Pocket Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="brand">
+            <div class="logo">P</div>
+            <div>
+                <h1>Pocket Hub</h1>
+                <p>Your personal offline space</p>
+            </div>
+        </div>
+        <span class="offline">● Offline</span>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <p class="small">YOUR WORKSPACE</p>
+            <h2>Welcome back!</h2>
+            <p>Keep your ideas and tasks in one place.</p>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <span>Total tasks</span>
+                <strong id="taskCount">0</strong>
+            </div>
+            <div class="stat-card">
+                <span>Completed</span>
+                <strong id="completedCount">0</strong>
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>New task</h2>
+
+            <div class="input-area">
+                <input
+                    id="taskInput"
+                    type="text"
+                    placeholder="Write a new task..."
+                    maxlength="200">
+                <button id="addButton">Add</button>
+            </div>
+
+            <h2 class="list-title">My tasks</h2>
+
+            <div id="taskList"></div>
+            <p id="emptyMessage">No tasks yet. Add your first task!</p>
+        </section>
+
+        <footer>
+            Pocket Hub · Version 1.0
+        </footer>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
